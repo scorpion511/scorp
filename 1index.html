@@ -659,15 +659,17 @@
     }
   }
 
-  function unlock() {
+   function unlock() {
     if (hashCode(input.value) !== PASS_HASH) {
       err.textContent = "INVALID CODE";
       input.value = "";
       return;
     }
+    sessionStorage.setItem("scorp_auth", "2138144283");
     stopMatrix();
     window.location.href = targetUrl;
   }
+
 
   confirm.addEventListener("click", unlock);
   cancel.addEventListener("click", function () {
