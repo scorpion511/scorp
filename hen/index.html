@@ -97,6 +97,49 @@
             box-shadow: 0 0 20px #5ce2ff, 0 0 40px #00bfff;
             text-shadow: 0 0 8px #fff;
         }
+        /* Signature Master Button for PS4-NEXHEN-GOLDHEN */
+.scorp-master-btn {
+  position: relative;
+  border: 2px solid #ffcc00;
+  background: linear-gradient(135deg, rgba(25, 12, 4, 0.9), rgba(4, 10, 21, 0.85));
+  color: #fff8dc;
+  font-size: 18px;
+  padding: 15px 38px;
+  min-width: 280px;
+  box-shadow: 0 0 18px rgba(255, 204, 0, 0.45), inset 0 0 12px rgba(255, 102, 0, 0.25);
+  text-shadow: 0 0 8px rgba(255, 204, 0, 0.7);
+  animation: masterPulse 2.5s infinite ease-in-out;
+}
+
+.scorp-master-btn:hover {
+  background: linear-gradient(135deg, #ffcc00, #ff6600);
+  color: #040a05;
+  border-color: #ffffff;
+  box-shadow: 0 0 28px #ffcc00, 0 0 55px #ff6600;
+  text-shadow: none;
+  transform: translateY(-3px) scale(1.03);
+}
+
+.scorp-master-badge {
+  position: absolute;
+  top: -11px;
+  right: 12px;
+  background: linear-gradient(90deg, #ff3300, #ff9900);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  border: 1px solid #fff;
+  box-shadow: 0 0 10px #ff6600;
+}
+
+@keyframes masterPulse {
+  0%, 100% { box-shadow: 0 0 15px rgba(255, 204, 0, 0.4), inset 0 0 10px rgba(255, 102, 0, 0.2); }
+  50% { box-shadow: 0 0 26px rgba(255, 204, 0, 0.8), inset 0 0 16px rgba(255, 102, 0, 0.4); }
+}
+
         @keyframes shake {
             0% { transform: translateY(-3px) translateX(0); }
             20% { transform: translateY(-3px) translateX(-2px); }
@@ -191,7 +234,10 @@
         <a href="https://scorpion511.github.io/PS4-12-14/" class="scorp-btn" onmouseover="document.getElementById('msgs').innerHTML='PS4 Version 13.02:13.52 GoldHEN'">FW 12.00:14.02</a>
         <a href="https://scorpion511.github.io/PS4-14.00/" class="scorp-btn" onmouseover="document.getElementById('msgs').innerHTML='PS4 Version 14.00 GoldHEN'">FW 14.00</a>
         <a href="https://scorpion511.github.io/PS4-14.02/" class="scorp-btn" onmouseover="document.getElementById('msgs').innerHTML='PS4 Version 14.02 GoldHEN'">FW 14.02</a>
-        <a href="https://scorpion511.github.io/PS4-NEX4ALL" class="scorp-btn" onmouseover="document.getElementById('msgs').innerHTML='PS4 ALL FIRMWARES Master'">PS4-NEXHEN-GOLDHEN</a>
+        <a href="https://scorpion511.github.io/PS4-NEX4ALL/" class="scorp-btn scorp-master-btn" onmouseover="document.getElementById('msgs').innerHTML='⭐ MASTER HOST: All PS4 Firmwares (5.05 – 14.04) • NexHEN & GoldHEN'">
+  <span class="scorp-master-badge">ALL FIRMWARES</span>
+  🦂 PS4-NEXHEN-GOLDHEN
+</a>
         <a href="restore/index.html" class="scorp-btn scorp-restore-btn" onmouseover="document.getElementById('msgs').innerHTML='Restore User Guide Settings'">Restore</a>
     </div>
     
