@@ -18,42 +18,23 @@
         }
 
         /* High-End Glowing Header Style */
-        .scorp-header {
-            font-size: 32px;
-            margin-top: 40px;
-            margin-bottom: 20px;
-            text-transform: uppercase;
-            font-weight: 900;
-            letter-spacing: 2px;
-            color: #fff;
-            text-shadow: 0 0 10px #ff3300, 0 0 20px #ff3300, 0 0 30px #ff6600, 0 0 40px #ff6600;
-        }
-
-        .menu-container {
-            margin-top: 40px;
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            flex-wrap: wrap;
-            padding: 0 50px;
-        }
-         /* === 1. STANDARD FIRMWARE BUTTONS: MIDNIGHT INDIGO & PRISM CYAN === */
+        /* === 1. STANDARD FIRMWARE BUTTONS: SMOKED OBSIDIAN & ROYAL AMETHYST (NO BLUE) === */
 .scorp-btn {
     display: inline-block;
     text-decoration: none;
-    background: linear-gradient(155deg, rgba(22, 27, 64, 0.92), rgba(8, 11, 28, 0.96));
-    color: #f1f5f9;
+    background: linear-gradient(155deg, rgba(46, 20, 56, 0.92), rgba(16, 8, 22, 0.97));
+    color: #faf5ff;
     font-size: 15px;
     font-weight: 700;
     letter-spacing: 1.2px;
     padding: 13px 28px;
     margin: 10px;
-    border: 1.5px solid rgba(129, 140, 248, 0.65);
+    border: 1.5px solid rgba(216, 180, 254, 0.65);
     border-radius: 13px;
     box-shadow: 
         0 6px 20px rgba(0, 0, 0, 0.75),
-        inset 0 1px 1px rgba(199, 210, 254, 0.25),
-        0 0 14px rgba(99, 102, 241, 0.25);
+        inset 0 1px 1px rgba(243, 232, 255, 0.25),
+        0 0 14px rgba(192, 132, 252, 0.25);
     text-shadow: 0 2px 4px rgba(0, 0, 0, 0.9);
     transition: all 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
     cursor: pointer;
@@ -62,90 +43,89 @@
 }
 
 .scorp-btn:hover, .scorp-btn:focus {
-    background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
-    color: #050814;
+    background: linear-gradient(135deg, #e879f9 0%, #9333ea 100%);
+    color: #09050f;
     border-color: #ffffff;
     box-shadow: 
-        0 0 24px rgba(129, 140, 248, 0.9),
-        0 0 46px rgba(56, 189, 248, 0.55);
+        0 0 24px rgba(232, 121, 249, 0.9),
+        0 0 46px rgba(147, 51, 234, 0.6);
     text-shadow: none;
     transform: translateY(-3px) scale(1.02);
 }
 
-/* === 2. NEW / FEATURED FIRMWARE BUTTON: BIOLUMINESCENT EMERALD === */
+/* === 2. NEW / FEATURED FIRMWARE BUTTON: RICH JADE EMERALD & LIME === */
 .scorp-new-btn {
-    background: linear-gradient(155deg, rgba(6, 56, 48, 0.94), rgba(3, 22, 20, 0.97));
+    background: linear-gradient(155deg, rgba(12, 58, 36, 0.94), rgba(4, 24, 14, 0.97));
     color: #ecfdf5;
-    border: 1.5px solid #34d399;
+    border: 1.5px solid #4ade80;
     box-shadow: 
         0 6px 20px rgba(0, 0, 0, 0.75),
-        inset 0 1px 1px rgba(167, 243, 208, 0.35),
-        0 0 18px rgba(16, 185, 129, 0.45);
-    text-shadow: 0 0 8px rgba(52, 211, 153, 0.65);
+        inset 0 1px 1px rgba(187, 247, 208, 0.35),
+        0 0 18px rgba(74, 222, 128, 0.45);
+    text-shadow: 0 0 8px rgba(74, 222, 128, 0.65);
 }
 
 .scorp-new-btn:hover, .scorp-new-btn:focus {
-    background: linear-gradient(135deg, #34d399 0%, #059669 100%);
-    color: #02140e;
+    background: linear-gradient(135deg, #86efac 0%, #16a34a 100%);
+    color: #031409;
     border-color: #ffffff;
     box-shadow: 
-        0 0 28px #34d399,
-        0 0 54px rgba(16, 185, 129, 0.7);
+        0 0 28px #4ade80,
+        0 0 54px rgba(22, 163, 74, 0.7);
     text-shadow: none;
     transform: translateY(-3px) scale(1.03);
 }
 
-/* === 3. RESTORE BUTTON: SMOKED RUBY & ROSE SLATE === */
+/* === 3. RESTORE BUTTON: CRIMSON RUBY & GARNET === */
 .scorp-restore-btn {
-    background: linear-gradient(155deg, rgba(54, 16, 32, 0.92), rgba(18, 6, 12, 0.96));
-    border: 1.5px solid rgba(251, 113, 133, 0.6);
+    background: linear-gradient(155deg, rgba(64, 14, 26, 0.94), rgba(22, 5, 10, 0.97));
+    border: 1.5px solid rgba(251, 113, 133, 0.7);
     color: #ffe4e6;
     box-shadow: 
-        0 6px 18px rgba(0, 0, 0, 0.7),
-        inset 0 1px 1px rgba(254, 205, 211, 0.22),
-        0 0 14px rgba(244, 63, 94, 0.25);
+        0 6px 18px rgba(0, 0, 0, 0.75),
+        inset 0 1px 1px rgba(254, 205, 211, 0.25),
+        0 0 15px rgba(244, 63, 94, 0.35);
 }
 
 .scorp-restore-btn:hover, .scorp-restore-btn:focus {
-    background: linear-gradient(135deg, #fb7185 0%, #e11d48 100%);
-    color: #ffffff;
+    background: linear-gradient(135deg, #fda4af 0%, #e11d48 100%);
+    color: #0f0306;
     border-color: #ffffff;
     box-shadow: 
-        0 0 25px rgba(251, 113, 133, 0.85),
-        0 0 45px rgba(225, 29, 72, 0.5);
+        0 0 26px rgba(251, 113, 133, 0.9),
+        0 0 48px rgba(225, 29, 72, 0.65);
     text-shadow: none;
     transform: translateY(-3px);
 }
 
-/* === 4. SIGNATURE MASTER BUTTON: IMPERIAL CHAMPAGNE GOLD & ROYAL AURA === */
+/* === 4. SIGNATURE MASTER BUTTON: PERMANENT SUNSET GOLD-TO-MAGENTA GRADIENT === */
 .scorp-master-btn {
     position: relative;
-    border: 2px solid #fde047;
+    border: 2px solid #ffffff;
     border-radius: 15px;
-    background: linear-gradient(135deg, #2b1906 0%, #4c2312 48%, #1e1107 100%);
-    color: #fef9c3;
+    background: linear-gradient(135deg, #fef08a 0%, #f59e0b 45%, #ec4899 100%);
+    color: #09050f;
     font-size: 17px;
-    font-weight: 800;
+    font-weight: 900;
     letter-spacing: 1.4px;
     padding: 16px 42px;
     min-width: 300px;
     box-shadow: 
         0 10px 28px rgba(0, 0, 0, 0.8),
-        inset 0 1px 2px rgba(254, 240, 138, 0.6),
-        0 0 22px rgba(250, 204, 21, 0.55),
-        0 0 38px rgba(244, 63, 94, 0.35);
-    text-shadow: 0 0 12px rgba(253, 224, 71, 0.85);
-    animation: luxuryMasterGlow 3s infinite ease-in-out;
+        inset 0 2px 3px rgba(255, 255, 255, 0.75),
+        0 0 28px #fde047,
+        0 0 55px rgba(236, 72, 153, 0.65);
+    text-shadow: none;
+    animation: permanentMasterGlow 2.8s infinite ease-in-out;
 }
 
 .scorp-master-btn:hover, .scorp-master-btn:focus {
-    background: linear-gradient(135deg, #fef08a 0%, #f59e0b 45%, #ec4899 100%);
-    color: #09050f;
-    border-color: #ffffff;
+    background: linear-gradient(135deg, #ffffff 0%, #fde047 35%, #f59e0b 70%, #db2777 100%);
+    color: #000000;
+    border-color: #fef08a;
     box-shadow: 
-        0 0 32px #fde047,
-        0 0 65px rgba(236, 72, 153, 0.75);
-    text-shadow: none;
+        0 0 38px #ffffff,
+        0 0 75px rgba(236, 72, 153, 0.95);
     transform: translateY(-4px) scale(1.04);
 }
 
@@ -154,33 +134,31 @@
     position: absolute;
     top: -12px;
     right: 16px;
-    background: linear-gradient(90deg, #be123c, #f59e0b, #fde047);
-    color: #09050f;
+    background: linear-gradient(90deg, #111827, #831843);
+    color: #fef08a;
     font-size: 10px;
     font-weight: 900;
     letter-spacing: 1.1px;
     padding: 3px 12px;
     border-radius: 999px;
-    border: 1.5px solid #ffffff;
-    box-shadow: 0 3px 14px rgba(245, 158, 11, 0.9);
+    border: 1.5px solid #fef08a;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.85);
 }
 
-@keyframes luxuryMasterGlow {
+@keyframes permanentMasterGlow {
     0%, 100% {
-        border-color: #fde047;
         box-shadow: 
             0 10px 28px rgba(0, 0, 0, 0.8),
-            inset 0 1px 2px rgba(254, 240, 138, 0.5),
-            0 0 20px rgba(250, 204, 21, 0.5),
-            0 0 36px rgba(236, 72, 153, 0.3);
+            inset 0 2px 3px rgba(255, 255, 255, 0.7),
+            0 0 24px #fde047,
+            0 0 48px rgba(236, 72, 153, 0.55);
     }
     50% {
-        border-color: #ffffff;
         box-shadow: 
             0 10px 30px rgba(0, 0, 0, 0.85),
-            inset 0 1px 3px rgba(255, 255, 255, 0.75),
-            0 0 34px rgba(253, 224, 71, 0.85),
-            0 0 55px rgba(236, 72, 153, 0.55);
+            inset 0 2px 4px rgba(255, 255, 255, 0.9),
+            0 0 36px #fde047,
+            0 0 68px rgba(236, 72, 153, 0.85);
     }
 }
 
@@ -361,14 +339,14 @@
     </script>
      <div style="position: fixed; bottom: 20px; left: 20px; z-index: 9999; text-align: center;">
       <!-- Scan to Chat QR Code Block -->
-<div style="margin: 10px auto; text-align: center;">
+<div style="margin: 8px auto; text-align: center;">
 
-<p style="font-size: 12px; color: #00f0ff; margin: 0 0 8px 0; font-weight: bold; letter-spacing: 1px; text-transform: uppercase;">
+<p style="font-size: 8px; color: #00f0ff; margin: 0 0 8px 0; font-weight: bold; letter-spacing: 1px; text-transform: uppercase;">
 
     Scan to Chat WHATSAPP/ إمسح الكود للتواصل
         </p>
         <div style="display: inline-block; padding: 8px; background: #ffffff; border-radius: 8px; border: 2px solid #00f0ff; box-shadow: 0 0 12px rgba(0, 240, 255, 0.4);">
-            <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://wa.me/201093424331" alt="WhatsApp QR Code" style="display: block; width: 120px; height: 120px; min-width: 120px; min-height: 120px;"
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://wa.me/201093424331" alt="WhatsApp QR Code" style="display: block; width: 85px; height: 85px; min-width: 85px; min-height: 85px;"
  />
         </div>
     </div>
