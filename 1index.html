@@ -134,6 +134,59 @@
             text-shadow: none;
             transform: translateY(-2px);
         }
+/* === PS5 BUTTON 1 (14.00:14.42): ROYAL AMETHYST & NEON MAGENTA === */
+.scorp-ps5-purple {
+    border-color: #e879f9;
+    background: linear-gradient(145deg, #381248, #140620);
+    color: #fdf4ff;
+    box-shadow: 0 0 16px rgba(232, 121, 249, 0.45);
+}
+.scorp-ps5-purple:hover {
+    background: linear-gradient(135deg, #f0abfc, #c026d3);
+    color: #09050f;
+    border-color: #ffffff;
+    box-shadow: 0 0 24px #e879f9;
+}
+
+/* === PS5 BUTTON 2 (7.00 TO 13.60): EMERALD JADE & GOLD === */
+.scorp-ps5-gold {
+    border-color: #fbbf24;
+    background: linear-gradient(145deg, #3b2406, #170d02);
+    color: #fef3c7;
+    box-shadow: 0 0 16px rgba(251, 191, 36, 0.45);
+}
+.scorp-ps5-gold:hover {
+    background: linear-gradient(135deg, #fef08a, #f59e0b, #ec4899);
+    color: #09050f;
+    border-color: #ffffff;
+    box-shadow: 0 0 26px #fde047, 0 0 45px rgba(236, 72, 153, 0.75);
+}
+/* === PS3 DEVICE: EMERALD JADE === */
+.scorp-ps3-green {
+    border-color: #4ade80;
+    background: linear-gradient(145deg, #0c3a24, #04180e);
+    color: #ecfdf5;
+    box-shadow: 0 0 14px rgba(74, 222, 128, 0.4);
+}
+.scorp-ps3-green:hover {
+    background: linear-gradient(135deg, #86efac, #16a34a);
+    color: #031409;
+    border-color: #ffffff;
+}
+
+/* === TOOLS & THEMES: CRIMSON RUBY === */
+.scorp-tools-ruby {
+    border-color: #fb7185;
+    background: linear-gradient(145deg, #400e1a, #16050a);
+    color: #ffe4e6;
+    box-shadow: 0 0 14px rgba(251, 113, 133, 0.4);
+}
+.scorp-tools-ruby:hover {
+    background: linear-gradient(135deg, #fda4af, #e11d48);
+    color: #0f0306;
+    border-color: #ffffff;
+}
+
 
         .credit-link-wrapper {
             margin: 0.5vh 0 1.5vh 0;
@@ -291,46 +344,48 @@
 
     <div id="all">
         
-        <div class="button-row">
-            <a href="ps3/auto490/index.html" class="scorp-btn" onMouseOver="document.getElementById('msgs').innerHTML='Scorp page device PS3'">
-                PS3 DEVICE
-            </a>
-            <a href="https://scorpion511.github.io/scorp/hen/index.html" class="scorp-btn" onMouseOver="document.getElementById('msgs').innerHTML='Scorp page device PS4'">
-                PS4 DEVICE
-            </a>
-            <a href="ps5/index.html" class="scorp-btn" onMouseOver="document.getElementById('msgs').innerHTML='Scorp page device PS5'">
-                PS5 DEVICE FW 1.00:5.00
-            </a>
-            <a href="https://scorpion511.github.io/PS5-SCORPION/" class="scorp-btn" onMouseOver="document.getElementById('msgs').innerHTML='Scorp page device PS5 FIRMWARE 7.00 TO 13.60'">
-    PS5 DEVICE FIRMWARE 7.00 TO 13.60
-</a>
-        </div>
-        
-        <div class="button-row">
-            <a href="https://scorpion511.github.io/scorp/900c/index.html" class="scorp-btn" onMouseOver="document.getElementById('msgs').innerHTML='A set of tools used PlayStation devices'">
-                PS TOOLS
-            </a>
-        </div>
-        
-        <div class="credit-link-wrapper">
-            <h1>
-               <a href="https://scorpion511.github.io/Ahmed.Essam/hen/index.html" style="color: red; text-decoration: none; border-bottom: 1px dashed red; padding-bottom: 1px;"
-                  onMouseOver="document.getElementById('msgs').innerHTML='FIRMWARE 9.00 Auto EXPLOIT WITHOUT USB'">
-                    Ahmed Essam
-                </a>
-            </h1>
-        </div>
-<div class="button-row">
-            <a href="#" class="scorp-btn" 
-               onMouseOver="document.getElementById('msgs').innerHTML='Install FPKGi Store directly onto your PS4 dashboard!'"
-               onclick="installFPKGiStore(event)">
-                PS4 THEMES
-            </a>
+       <div class="button-row">
+    <a href="ps3/auto490/index.html" class="scorp-btn scorp-ps3-green" onMouseOver="document.getElementById('msgs').innerHTML='Scorp page device PS3'">
+        PS3 DEVICE
+    </a>
+    <a href="https://scorpion511.github.io/scorp/hen/index.html" class="scorp-btn" onMouseOver="document.getElementById('msgs').innerHTML='Scorp page device PS4'">
+        PS4 DEVICE
+    </a>
+    <a href="ps5/index.html" class="scorp-btn scorp-ps5-purple" onMouseOver="document.getElementById('msgs').innerHTML='Scorp page device PS5 FIRMWARE 14.00:14.42'">
+        PS5 DEVICE FW 14.00:14.42
+    </a>
+    <a href="https://scorpion511.github.io/PS5-SCORPION/" class="scorp-btn scorp-ps5-gold" onMouseOver="document.getElementById('msgs').innerHTML='Scorp page device PS5 FIRMWARE 7.00 TO 13.60'">
+        PS5 DEVICE FIRMWARE 7.00 TO 13.60
+    </a>
+</div>
 
-            <a href="https://pkg-zone.com" class="scorp-btn" 
-               onMouseOver="document.getElementById('msgs').innerHTML='The ultimate community homebrew and custom theme database!'">
-                PKG-ZONE SITE
-            </a>
+<div class="button-row">
+    <a href="https://scorpion511.github.io/scorp/900c/index.html" class="scorp-btn scorp-tools-ruby" onMouseOver="document.getElementById('msgs').innerHTML='A set of tools used PlayStation devices'">
+        PS TOOLS
+    </a>
+</div>
+<div class="credit-link-wrapper">
+    <h1>
+        <a href="https://scorpion511.github.io/Ahmed.Essam/hen/index.html" style="color: red; text-decoration: none; border-bottom: 1px dashed red; padding-bottom: 1px;"
+           onMouseOver="document.getElementById('msgs').innerHTML='FIRMWARE 9.00 Auto EXPLOIT WITHOUT USB'">
+            Ahmed Essam
+        </a>
+    </h1>
+</div>
+
+<div class="button-row">
+    <a href="#" class="scorp-btn scorp-tools-ruby" 
+       onMouseOver="document.getElementById('msgs').innerHTML='Install FPKGi Store directly onto your PS4 dashboard!'"
+       onclick="installFPKGiStore(event)">
+        PS4 THEMES
+    </a>
+
+    <a href="https://pkg-zone.com" class="scorp-btn scorp-tools-ruby" 
+       onMouseOver="document.getElementById('msgs').innerHTML='The ultimate community homebrew and custom theme database!'">
+        PKG-ZONE SITE
+    </a>
+</div>
+
   <!-- Cyberpunk Contact & Profile Card Section - Locked in Bottom Left corner to never cover main buttons -->
 <div class="scorp-dev-card" onMouseOver="document.getElementById('msgs').innerHTML='Need console support? Contact the Hacking Developer directly.'" style="position: fixed; bottom: 15px; left: 15px; width: 250px; background: rgba(0, 10, 20, 0.85); border: 2px solid #00f0ff; border-radius: 12px; box-shadow: 0 0 15px rgba(0, 240, 255, 0.3); padding: 12px; text-align: center; z-index: 9999; box-sizing: border-box;">
     
@@ -641,15 +696,20 @@
     }
   }
 
-  // Only lock the PS5 7.00 to 13.60 button
+    // Lock both PS5 buttons (14.00:14.42 and 7.00 to 13.60)
   var links = document.querySelectorAll("a[href]");
   for (var i = 0; i < links.length; i++) {
     var href = links[i].getAttribute("href") || "";
     var text = links[i].textContent || "";
-    if (href.indexOf("PS5-SCORPION") !== -1 || text.indexOf("13.60") !== -1) {
+    if (
+      href.indexOf("PS5-SCORPION") !== -1 ||
+      text.indexOf("13.60") !== -1 ||
+      text.indexOf("14.42") !== -1
+    ) {
       links[i].addEventListener("click", function (e) {
         e.preventDefault();
         targetUrl = this.getAttribute("href");
+        document.getElementById("ps5GateTitle").textContent = text.trim();
         err.textContent = "";
         input.value = "";
         overlay.classList.add("active");
@@ -658,6 +718,7 @@
       });
     }
   }
+
 
    function unlock() {
     if (hashCode(input.value) !== PASS_HASH) {
